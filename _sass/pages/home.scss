@@ -49,6 +49,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .profile-image {
+  flex-shrink: 0;
   margin-bottom: 2rem;
   
   img {
@@ -326,7 +327,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Responsive styles */
 @media screen and (min-width: 576px) {
-  .news-grid {
+  .news-grid, .projects-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
